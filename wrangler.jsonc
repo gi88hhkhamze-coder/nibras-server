@@ -1,0 +1,5 @@
+{
+  "name": "nibras-server",
+  "main": "index.js",
+  "compatibility_date": "2025-06-01"
+}
